@@ -1,0 +1,1471 @@
+"Cube Title","Product Id","CANSIM Id",URL,"Cube Notes","Archive Status",Frequency,"Start Reference Period","End Reference Period","Total number of dimensions",Universe,"Variable List"
+"Religion by ethnic or cultural origins: Canada, provinces and territories and census metropolitan areas with parts","98100341",,"https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810034101",,"CURRENT - a cube available to the public and that is current","Occasional","2021-01-01","2021-01-01","7","Persons in private households in occupied private dwellings, 2021 Census — 25% Sample data","Ethnic or cultural origin (530), Religion (25), Age (15C), Gender (3), Single and multiple ethnic or cultural origin responses (3), Generation status (4)"
+
+"Dimension ID","Dimension name","Dimension Notes","Dimension Correction Notes","Dimension Definitions"
+"1","Geography",,,""
+"2","Religion (25)",1,,""
+"3","Age (15C)",4,,""
+"4","Gender (3)",5;6,,""
+"5","Single and multiple ethnic or cultural origin responses (3)",9,,""
+"6","Ethnic or cultural origin (530)",13,,""
+"7","Generation status (4)",101,,""
+
+"Dimension ID","Member Name","Classification Code","Member ID","Parent Member ID",Terminated,"Member Notes","Member Correction Notes","Member Geo Attribute Keys","Member Definitions"
+"1","Canada","[11124]","1","","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Newfoundland and Labrador","[10]","2","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","St. John's (CMA), N.L.","[001]","3","2","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Prince Edward Island","[11]","4","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Nova Scotia","[12]","5","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Halifax (CMA), N.S.","[205]","6","5","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","New Brunswick","[13]","7","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Fredericton (CMA), N.B.","[320]","8","7","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Moncton (CMA), N.B.","[305]","9","7","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Saint John (CMA), N.B.","[310]","10","7","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Quebec","[24]","11","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Drummondville (CMA), Que.","[447]","12","11","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Montréal (CMA), Que.","[462]","13","11","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Québec (CMA), Que.","[421]","14","11","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Saguenay (CMA), Que.","[408]","15","11","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Sherbrooke (CMA), Que.","[433]","16","11","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Trois-Rivières (CMA), Que.","[442]","17","11","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Ontario","[35]","18","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Barrie (CMA), Ont.","[568]","19","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Belleville - Quinte West (CMA), Ont.","[522]","20","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Brantford (CMA), Ont.","[543]","21","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Greater Sudbury (CMA), Ont.","[580]","22","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Guelph (CMA), Ont.","[550]","23","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Hamilton (CMA), Ont.","[537]","24","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Kingston (CMA), Ont.","[521]","25","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Kitchener - Cambridge - Waterloo (CMA), Ont.","[541]","26","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","London (CMA), Ont.","[555]","27","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Oshawa (CMA), Ont.","[532]","28","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Ottawa - Gatineau (CMA), Ont./Que.","[505]","29","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Ottawa - Gatineau (Ontario part) (CMA), Ont.","[35505]","30","29","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Ottawa - Gatineau (Quebec part) (CMA), Que.","[24505]","31","29","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Peterborough (CMA), Ont.","[529]","32","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","St. Catharines - Niagara (CMA), Ont.","[539]","33","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Thunder Bay (CMA), Ont.","[595]","34","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Toronto (CMA), Ont.","[535]","35","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Windsor (CMA), Ont.","[559]","36","18","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Manitoba","[46]","37","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Winnipeg (CMA), Man.","[602]","38","37","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Saskatchewan","[47]","39","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Regina (CMA), Sask.","[705]","40","39","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Saskatoon (CMA), Sask.","[725]","41","39","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Alberta","[48]","42","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Calgary (CMA), Alta.","[825]","43","42","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Edmonton (CMA), Alta.","[835]","44","42","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Lethbridge (CMA), Alta.","[810]","45","42","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Red Deer (CMA), Alta.","[830]","46","42","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","British Columbia","[59]","47","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Abbotsford - Mission (CMA), B.C.","[932]","48","47","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Chilliwack (CMA), B.C.","[930]","49","47","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Kamloops (CMA), B.C.","[925]","50","47","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Kelowna (CMA), B.C.","[915]","51","47","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Nanaimo (CMA), B.C.","[938]","52","47","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Vancouver (CMA), B.C.","[933]","53","47","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Victoria (CMA), B.C.","[935]","54","47","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Yukon","[60]","55","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Northwest Territories","[61]","56","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Nunavut","[62]","57","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"2","Total - Religion","","1","","",2,,,
+"2","Buddhist","","2","1","",,,,
+"2","Christian","","3","1","",,,,
+"2","Christian, n.o.s.","","4","3","",3,,,
+"2","Anabaptist","","5","3","",,,,
+"2","Anglican","","6","3","",,,,
+"2","Baptist","","7","3","",,,,
+"2","Catholic","","8","3","",,,,
+"2","Christian Orthodox","","9","3","",,,,
+"2","Jehovah's Witness","","10","3","",,,,
+"2","Latter Day Saints","","11","3","",,,,
+"2","Lutheran","","12","3","",,,,
+"2","Methodist and Wesleyan (Holiness)","","13","3","",,,,
+"2","Pentecostal and other Charismatic","","14","3","",,,,
+"2","Presbyterian","","15","3","",,,,
+"2","Reformed","","16","3","",,,,
+"2","United Church","","17","3","",,,,
+"2","Other Christian and Christian-related traditions","","18","3","",,,,
+"2","Hindu","","19","1","",,,,
+"2","Jewish","","20","1","",,,,
+"2","Muslim","","21","1","",,,,
+"2","Sikh","","22","1","",,,,
+"2","Traditional (North American Indigenous) spirituality","","23","1","",,,,
+"2","Other religions and spiritual traditions","","24","1","",,,,
+"2","No religion and secular perspectives","","25","1","",,,,
+"3","Total - Age","","1","","",,,,
+"3","0 to 14 years","","2","1","",,,,
+"3","15 years and over","","3","1","",,,,
+"3","15 to 24 years","","4","3","",,,,
+"3","15 to 19 years","","5","4","",,,,
+"3","20 to 24 years","","6","4","",,,,
+"3","25 to 64 years","","7","3","",,,,
+"3","25 to 54 years","","8","7","",,,,
+"3","25 to 34 years","","9","8","",,,,
+"3","35 to 44 years","","10","8","",,,,
+"3","45 to 54 years","","11","8","",,,,
+"3","55 to 64 years","","12","7","",,,,
+"3","65 years and over","","13","3","",,,,
+"3","65 to 74 years","","14","13","",,,,
+"3","75 years and over","","15","13","",,,,
+"4","Total - Gender","","1","","",,,,
+"4","Men+","","2","1","",7,,,
+"4","Women+","","3","1","",8,,,
+"5","Total - Single and multiple ethnic or cultural origin responses","","1","","",10,,,
+"5","Single ethnic or cultural origin responses","","2","1","",11,,,
+"5","Multiple ethnic or cultural origin responses","","3","1","",12,,,
+"6","Total - Ethnic or cultural origin","","1","","",14,,,
+"6","North American origins","","2","1","",,,,
+"6","North American, n.o.s.","","3","2","",15,,,
+"6","North American Indigenous origins","","4","2","",,,,
+"6","North American Indigenous, n.o.s.","","5","4","",16,,,
+"6","First Nations (North American Indian) origins","","6","4","",,,,
+"6","First Nations (North American Indian), n.o.s.","","7","6","",17,,,
+"6","Abenaki","","8","6","",,,,
+"6","Anishinaabe origins","","9","6","",,,,
+"6","Anishinaabe, n.o.s.","","10","9","",18,,,
+"6","Algonquin","","11","9","",,,,
+"6","Odawa","","12","9","",,,,
+"6","Ojibway","","13","9","",,,,
+"6","Oji-Cree","","14","9","",,,,
+"6","Potawatomi","","15","9","",,,,
+"6","Saulteaux","","16","9","",,,,
+"6","Anishinaabe origins, n.i.e.","","17","9","",19,,,
+"6","Apache","","18","6","",,,,
+"6","Atikamekw","","19","6","",,,,
+"6","Blackfoot origins","","20","6","",,,,
+"6","Blackfoot, n.o.s.","","21","20","",20,,,
+"6","Blood (Kainai)","","22","20","",,,,
+"6","Piikani","","23","20","",,,,
+"6","Siksika","","24","20","",,,,
+"6","Blackfoot origins, n.i.e.","","25","20","",21,,,
+"6","Cherokee","","26","6","",,,,
+"6","Cheyenne","","27","6","",,,,
+"6","Choctaw","","28","6","",,,,
+"6","Cree origins","","29","6","",,,,
+"6","Cree, n.o.s.","","30","29","",22,,,
+"6","Moose Cree","","31","29","",,,,
+"6","Plains Cree","","32","29","",,,,
+"6","Swampy Cree","","33","29","",,,,
+"6","Woodland Cree","","34","29","",,,,
+"6","Cree origins, n.i.e.","","35","29","",23,,,
+"6","Delaware (Lenape)","","36","6","",,,,
+"6","Dene origins","","37","6","",,,,
+"6","Dene, n.o.s.","","38","37","",24,,,
+"6","Beaver (Dunne-za)","","39","37","",,,,
+"6","Carrier (Dakelh)","","40","37","",,,,
+"6","Chilcotin (Tsilhqot'in)","","41","37","",,,,
+"6","Chipewyan (Denesuline)","","42","37","",,,,
+"6","Dene Tha’ (Slavey)","","43","37","",,,,
+"6","Gwich'in","","44","37","",,,,
+"6","Kaska","","45","37","",,,,
+"6","Sahtú (North Slavey)","","46","37","",,,,
+"6","Tahltan","","47","37","",,,,
+"6","Tlicho (Dogrib)","","48","37","",,,,
+"6","Tlingit","","49","37","",,,,
+"6","Tse'khene (Sekani)","","50","37","",,,,
+"6","Tsuut'ina (Sarcee)","","51","37","",,,,
+"6","Tutchone","","52","37","",,,,
+"6","Wet'suwet'en","","53","37","",,,,
+"6","Dene origins, n.i.e.","","54","37","",25,,,
+"6","Gitxsan","","55","6","",,,,
+"6","Haida","","56","6","",,,,
+"6","Haisla","","57","6","",,,,
+"6","Heiltsuk","","58","6","",,,,
+"6","Huron (Wendat)","","59","6","",,,,
+"6","Innu origins","","60","6","",,,,
+"6","Innu/Montagnais, n.o.s.","","61","60","",26,,,
+"6","Naskapi","","62","60","",,,,
+"6","Iroquoian (Haudenosaunee) origins","","63","6","",,,,
+"6","Iroquois (Haudenosaunee), n.o.s.","","64","63","",27,,,
+"6","Cayuga","","65","63","",,,,
+"6","Mohawk","","66","63","",,,,
+"6","Oneida","","67","63","",,,,
+"6","Tuscarora","","68","63","",,,,
+"6","Iroquoian (Haudenosaunee) origins, n.i.e.","","69","63","",28,,,
+"6","Ktunaxa (Kutenai)","","70","6","",,,,
+"6","Kwakwaka'wakw origins","","71","6","",,,,
+"6","Kwakwaka'wakw, n.o.s.","","72","71","",29,,,
+"6","Kwakiutl","","73","71","",,,,
+"6","Laich-kwil-tach","","74","71","",,,,
+"6","'Namgis","","75","71","",,,,
+"6","Quatsino","","76","71","",,,,
+"6","Kwakwaka'wakw origins, n.i.e.","","77","71","",30,,,
+"6","Maliseet","","78","6","",,,,
+"6","Mi'kmaq origins","","79","6","",,,,
+"6","Mi'kmaq, n.o.s.","","80","79","",31,,,
+"6","Qalipu Mi'kmaq","","81","79","",,,,
+"6","Navajo","","82","6","",,,,
+"6","Nisga'a","","83","6","",,,,
+"6","Nuu-chah-nulth origins","","84","6","",,,,
+"6","Nuu-chah-nulth, n.o.s.","","85","84","",32,,,
+"6","Ahousaht","","86","84","",,,,
+"6","Ditidaht","","87","84","",,,,
+"6","Tla-o-qui-aht","","88","84","",,,,
+"6","Tseshaht","","89","84","",,,,
+"6","Nuu-chah-nulth origins, n.i.e.","","90","84","",33,,,
+"6","Nuxalk","","91","6","",,,,
+"6","Passamaquoddy","","92","6","",,,,
+"6","Salish origins","","93","6","",,,,
+"6","Salish, n.o.s.","","94","93","",34,,,
+"6","Coast Salish origins","","95","93","",,,,
+"6","Coast Salish, n.o.s.","","96","95","",35,,,
+"6","Chemainus (Stz'uminus)","","97","95","",,,,
+"6","Cowichan","","98","95","",,,,
+"6","Homalco","","99","95","",,,,
+"6","Musqueam","","100","95","",,,,
+"6","Penelakut","","101","95","",,,,
+"6","Shíshálh (Sechelt)","","102","95","",,,,
+"6","Snuneymuxw","","103","95","",,,,
+"6","Squamish","","104","95","",,,,
+"6","Stó:lo","","105","95","",,,,
+"6","WSÁNEC (Saanich)","","106","95","",,,,
+"6","Coast Salish origins, n.i.e.","","107","95","",36,,,
+"6","Interior Salish origins","","108","93","",,,,
+"6","Interior Salish, n.o.s.","","109","108","",37,,,
+"6","Nlaka'pamux (Thompson)","","110","108","",,,,
+"6","Okanagan (Syilx)","","111","108","",,,,
+"6","Secwepemc (Shuswap)","","112","108","",,,,
+"6","St'at'imc (Lillooet)","","113","108","",,,,
+"6","Interior Salish origins, n.i.e.","","114","108","",38,,,
+"6","Siouan origins","","115","6","",,,,
+"6","Sioux, n.o.s.","","116","115","",39,,,
+"6","Assiniboine","","117","115","",,,,
+"6","Dakota","","118","115","",,,,
+"6","Lakota","","119","115","",,,,
+"6","Stoney (Nakoda)","","120","115","",,,,
+"6","Tsimshian","","121","6","",,,,
+"6","Wuikinuxv","","122","6","",,,,
+"6","First Nations (North American Indian) origins, n.i.e.","","123","6","",40,,,
+"6","Inuit origins","","124","4","",,,,
+"6","Inuit, n.o.s.","","125","124","",41,,,
+"6","Inuvialuit","","126","124","",,,,
+"6","Inuit origins, n.i.e.","","127","124","",42,,,
+"6","Métis","","128","4","",,,,
+"6","Other North American origins","","129","2","",,,,
+"6","Acadian","","130","129","",,,,
+"6","African American","","131","129","",,,,
+"6","African Canadian","","132","129","",,,,
+"6","African Nova Scotian","","133","129","",,,,
+"6","Albertan","","134","129","",,,,
+"6","American","","135","129","",,,,
+"6","British Columbian","","136","129","",,,,
+"6","Canadian","","137","129","",,,,
+"6","Cape Bretoner","","138","129","",,,,
+"6","Franco Ontarian","","139","129","",,,,
+"6","French Canadian","","140","129","",,,,
+"6","Gaspesian","","141","129","",,,,
+"6","Manitoban","","142","129","",,,,
+"6","New Brunswicker","","143","129","",,,,
+"6","Newfoundlander","","144","129","",,,,
+"6","Nova Scotian","","145","129","",,,,
+"6","Ontarian","","146","129","",,,,
+"6","Pennsylvania Dutch","","147","129","",,,,
+"6","Prince Edward Islander","","148","129","",,,,
+"6","Québécois","","149","129","",,,,
+"6","Saskatchewanian","","150","129","",,,,
+"6","United Empire Loyalist","","151","129","",,,,
+"6","Other North American origins, n.i.e.","","152","129","",43,,,
+"6","European origins","","153","1","",,,,
+"6","European, n.o.s.","","154","153","",44,,,
+"6","British Isles origins","","155","153","",,,,
+"6","British Isles, n.o.s.","","156","155","",45,,,
+"6","Channel Islander","","157","155","",,,,
+"6","Cornish","","158","155","",,,,
+"6","English","","159","155","",,,,
+"6","Irish","","160","155","",,,,
+"6","Manx","","161","155","",,,,
+"6","Northern Irish","","162","155","",,,,
+"6","Orcadian","","163","155","",,,,
+"6","Scottish","","164","155","",,,,
+"6","Ulster Scot","","165","155","",,,,
+"6","Welsh","","166","155","",,,,
+"6","British Isles origins, n.i.e.","","167","155","",46,,,
+"6","French origins","","168","153","",,,,
+"6","French, n.o.s.","","169","168","",47,,,
+"6","Alsatian","","170","168","",,,,
+"6","Breton","","171","168","",,,,
+"6","Corsican","","172","168","",,,,
+"6","Norman","","173","168","",,,,
+"6","French origins, n.i.e.","","174","168","",48,,,
+"6","Other Western European origins","","175","153","",,,,
+"6","Western European, n.o.s.","","176","175","",49,,,
+"6","Austrian","","177","175","",,,,
+"6","Bavarian","","178","175","",,,,
+"6","Belgian","","179","175","",,,,
+"6","Dutch","","180","175","",,,,
+"6","Flemish","","181","175","",,,,
+"6","Frisian","","182","175","",,,,
+"6","German","","183","175","",,,,
+"6","Luxembourger","","184","175","",,,,
+"6","Swiss","","185","175","",,,,
+"6","Walloon","","186","175","",,,,
+"6","Other Western European origins, n.i.e.","","187","175","",50,,,
+"6","Other Northern European origins","","188","153","",,,,
+"6","Northern European, n.o.s.","","189","188","",51,,,
+"6","Danish","","190","188","",,,,
+"6","Finnish","","191","188","",,,,
+"6","Icelandic","","192","188","",,,,
+"6","Norwegian","","193","188","",,,,
+"6","Sami","","194","188","",,,,
+"6","Swedish","","195","188","",,,,
+"6","Other Northern European origins, n.i.e.","","196","188","",52,,,
+"6","Southern European origins","","197","153","",,,,
+"6","Southern European, n.o.s.","","198","197","",53,,,
+"6","Azorean","","199","197","",,,,
+"6","Basque","","200","197","",,,,
+"6","Catalan","","201","197","",,,,
+"6","Galician","","202","197","",,,,
+"6","Greek","","203","197","",,,,
+"6","Italian","","204","197","",,,,
+"6","Maltese","","205","197","",,,,
+"6","Portuguese","","206","197","",,,,
+"6","Sicilian","","207","197","",,,,
+"6","Spanish","","208","197","",,,,
+"6","Southern European origins, n.i.e.","","209","197","",54,,,
+"6","Southeast European origins","","210","153","",,,,
+"6","Southeast European, n.o.s.","","211","210","",55,,,
+"6","Albanian","","212","210","",,,,
+"6","Bosniak","","213","210","",,,,
+"6","Bosnian","","214","210","",,,,
+"6","Bulgarian","","215","210","",,,,
+"6","Croatian","","216","210","",,,,
+"6","Kosovar","","217","210","",,,,
+"6","Macedonian","","218","210","",,,,
+"6","Moldovan","","219","210","",,,,
+"6","Montenegrin","","220","210","",,,,
+"6","Romanian","","221","210","",,,,
+"6","Serbian","","222","210","",,,,
+"6","Slovenian","","223","210","",,,,
+"6","Transylvanian","","224","210","",,,,
+"6","Yugoslavian, n.o.s.","","225","210","",56,,,
+"6","Southeast European origins, n.i.e.","","226","210","",57,,,
+"6","Eastern European origins","","227","153","",,,,
+"6","Eastern European, n.o.s.","","228","227","",58,,,
+"6","Bohemian","","229","227","",,,,
+"6","Byelorussian","","230","227","",,,,
+"6","Czech","","231","227","",,,,
+"6","Czechoslovakian, n.o.s.","","232","227","",59,,,
+"6","Estonian","","233","227","",,,,
+"6","Hungarian","","234","227","",,,,
+"6","Kashubian","","235","227","",,,,
+"6","Latvian","","236","227","",,,,
+"6","Lithuanian","","237","227","",,,,
+"6","Polish","","238","227","",,,,
+"6","Russian","","239","227","",,,,
+"6","Ruthenian","","240","227","",,,,
+"6","Slovak","","241","227","",,,,
+"6","Ukrainian","","242","227","",,,,
+"6","Eastern European origins, n.i.e.","","243","227","",60,,,
+"6","Other European origins","","244","153","",,,,
+"6","Celtic, n.o.s.","","245","244","",61,,,
+"6","Roma","","246","244","",,,,
+"6","Slavic, n.o.s.","","247","244","",62,,,
+"6","Other European origins, n.i.e.","","248","244","",63,,,
+"6","Caribbean origins","","249","1","",,,,
+"6","Caribbean, n.o.s.","","250","249","",64,,,
+"6","African Caribbean","","251","249","",,,,
+"6","Antiguan","","252","249","",,,,
+"6","Aruban","","253","249","",,,,
+"6","Bahamian","","254","249","",,,,
+"6","Barbadian","","255","249","",,,,
+"6","Bermudian","","256","249","",,,,
+"6","Carib","","257","249","",,,,
+"6","Cuban","","258","249","",,,,
+"6","Dominica Islander","","259","249","",,,,
+"6","Dominican","","260","249","",,,,
+"6","Grenadian","","261","249","",,,,
+"6","Guadeloupean","","262","249","",,,,
+"6","Haitian","","263","249","",,,,
+"6","Indo-Caribbean","","264","249","",,,,
+"6","Jamaican","","265","249","",,,,
+"6","Kittitian/Nevisian","","266","249","",,,,
+"6","Maroon","","267","249","",,,,
+"6","Martinican","","268","249","",,,,
+"6","Montserratian","","269","249","",,,,
+"6","Puerto Rican","","270","249","",,,,
+"6","St. Lucian","","271","249","",,,,
+"6","Trinidadian/Tobagonian","","272","249","",,,,
+"6","Vincentian","","273","249","",,,,
+"6","West Indian, n.o.s.","","274","249","",65,,,
+"6","Caribbean origins, n.i.e.","","275","249","",66,,,
+"6","Latin, Central and South American origins","","276","1","",,,,
+"6","Latin, Central or South American, n.o.s.","","277","276","",67,,,
+"6","Arawak","","278","276","",,,,
+"6","Argentinian","","279","276","",,,,
+"6","Belizean","","280","276","",,,,
+"6","Bolivian","","281","276","",,,,
+"6","Brazilian","","282","276","",,,,
+"6","Chilean","","283","276","",,,,
+"6","Colombian","","284","276","",,,,
+"6","Costa Rican","","285","276","",,,,
+"6","Ecuadorian","","286","276","",,,,
+"6","Guatemalan","","287","276","",,,,
+"6","Guyanese","","288","276","",,,,
+"6","Hispanic, n.o.s.","","289","276","",68,,,
+"6","Honduran","","290","276","",,,,
+"6","Indigenous origins from Latin, Central and South America, n.i.e.","","291","276","",69,,,
+"6","Indo-Guyanese","","292","276","",,,,
+"6","Mapuche","","293","276","",,,,
+"6","Mayan","","294","276","",,,,
+"6","Mexican","","295","276","",,,,
+"6","Nicaraguan","","296","276","",,,,
+"6","Panamanian","","297","276","",,,,
+"6","Paraguayan","","298","276","",,,,
+"6","Peruvian","","299","276","",,,,
+"6","Pipil","","300","276","",,,,
+"6","Quechua","","301","276","",,,,
+"6","Salvadorean","","302","276","",,,,
+"6","Surinamese","","303","276","",,,,
+"6","Uruguayan","","304","276","",,,,
+"6","Venezuelan","","305","276","",,,,
+"6","Latin, Central and South American origins, n.i.e.","","306","276","",70,,,
+"6","African origins","","307","1","",,,,
+"6","African, n.o.s.","","308","307","",71,,,
+"6","Central and West African origins","","309","307","",,,,
+"6","Central or West African, n.o.s.","","310","309","",72,,,
+"6","Akan, n.o.s.","","311","309","",73,,,
+"6","Angolan","","312","309","",,,,
+"6","Ashanti","","313","309","",,,,
+"6","Bambara","","314","309","",,,,
+"6","Bamileke","","315","309","",,,,
+"6","Baoulé","","316","309","",,,,
+"6","Beninese","","317","309","",,,,
+"6","Burkinabe","","318","309","",,,,
+"6","Cameroonian","","319","309","",,,,
+"6","Cape Verdean","","320","309","",,,,
+"6","Central African","","321","309","",,,,
+"6","Chadian","","322","309","",,,,
+"6","Congolese","","323","309","",,,,
+"6","Edo","","324","309","",,,,
+"6","Esan","","325","309","",,,,
+"6","Ewe","","326","309","",,,,
+"6","Fante","","327","309","",,,,
+"6","Fulani","","328","309","",,,,
+"6","Ga-Adangbe","","329","309","",,,,
+"6","Gabonese","","330","309","",,,,
+"6","Gambian","","331","309","",,,,
+"6","Ghanaian","","332","309","",,,,
+"6","Guinean","","333","309","",,,,
+"6","Hausa","","334","309","",,,,
+"6","Igbo","","335","309","",,,,
+"6","Ivorian","","336","309","",,,,
+"6","Liberian","","337","309","",,,,
+"6","Luba","","338","309","",,,,
+"6","Malian","","339","309","",,,,
+"6","Malinké","","340","309","",,,,
+"6","Mauritanian","","341","309","",,,,
+"6","Mossi","","342","309","",,,,
+"6","Nigerian","","343","309","",,,,
+"6","Nigerien","","344","309","",,,,
+"6","Senegalese","","345","309","",,,,
+"6","Serer","","346","309","",,,,
+"6","Sierra Leonean","","347","309","",,,,
+"6","Soninke","","348","309","",,,,
+"6","Togolese","","349","309","",,,,
+"6","Wolof","","350","309","",,,,
+"6","Yoruba","","351","309","",,,,
+"6","Central and West African origins, n.i.e.","","352","309","",74,,,
+"6","North African origins","","353","307","",,,,
+"6","North African, n.o.s.","","354","353","",75,,,
+"6","Algerian","","355","353","",,,,
+"6","Berber","","356","353","",,,,
+"6","Dinka","","357","353","",,,,
+"6","Egyptian","","358","353","",,,,
+"6","Kabyle","","359","353","",,,,
+"6","Libyan","","360","353","",,,,
+"6","Moroccan","","361","353","",,,,
+"6","Sudanese","","362","353","",,,,
+"6","Tunisian","","363","353","",,,,
+"6","North African origins, n.i.e.","","364","353","",76,,,
+"6","Southern and East African origins","","365","307","",,,,
+"6","Southern or East African, n.o.s.","","366","365","",77,,,
+"6","Afar","","367","365","",,,,
+"6","Afrikaner","","368","365","",,,,
+"6","Amhara","","369","365","",,,,
+"6","Bantu, n.o.s.","","370","365","",78,,,
+"6","Burundian","","371","365","",,,,
+"6","Djiboutian","","372","365","",,,,
+"6","Eritrean","","373","365","",,,,
+"6","Ethiopian","","374","365","",,,,
+"6","Harari","","375","365","",,,,
+"6","Hutu","","376","365","",,,,
+"6","Kenyan","","377","365","",,,,
+"6","Kikuyu","","378","365","",,,,
+"6","Luo","","379","365","",,,,
+"6","Malagasy","","380","365","",,,,
+"6","Malawian","","381","365","",,,,
+"6","Mauritian","","382","365","",,,,
+"6","Mozambican","","383","365","",,,,
+"6","Namibian","","384","365","",,,,
+"6","Ndebele","","385","365","",,,,
+"6","Nubian","","386","365","",,,,
+"6","Oromo","","387","365","",,,,
+"6","Réunionnais","","388","365","",,,,
+"6","Rwandan","","389","365","",,,,
+"6","Seychellois","","390","365","",,,,
+"6","Shona","","391","365","",,,,
+"6","Somali","","392","365","",,,,
+"6","South African","","393","365","",,,,
+"6","South Sudanese","","394","365","",,,,
+"6","Swahili","","395","365","",,,,
+"6","Tanzanian","","396","365","",,,,
+"6","Tigrinya","","397","365","",,,,
+"6","Tswana (Batswana)","","398","365","",,,,
+"6","Tutsi","","399","365","",,,,
+"6","Ugandan","","400","365","",,,,
+"6","Zambian","","401","365","",,,,
+"6","Zimbabwean","","402","365","",,,,
+"6","Zulu","","403","365","",,,,
+"6","Southern and East African origins, n.i.e.","","404","365","",79,,,
+"6","African origins, n.i.e.","","405","307","",80,,,
+"6","Asian origins","","406","1","",,,,
+"6","Asian, n.o.s.","","407","406","",81,,,
+"6","West and Central Asian and Middle Eastern origins","","408","406","",,,,
+"6","West or Central Asian or Middle Eastern, n.o.s.","","409","408","",82,,,
+"6","Afghan","","410","408","",,,,
+"6","Armenian","","411","408","",,,,
+"6","Assyrian","","412","408","",,,,
+"6","Azerbaijani","","413","408","",,,,
+"6","Baloch","","414","408","",,,,
+"6","Circassian","","415","408","",,,,
+"6","Cypriot","","416","408","",,,,
+"6","Georgian","","417","408","",,,,
+"6","Greek Cypriot","","418","408","",,,,
+"6","Hazara","","419","408","",,,,
+"6","Iranian","","420","408","",,,,
+"6","Iraqi","","421","408","",,,,
+"6","Israeli","","422","408","",,,,
+"6","Jordanian","","423","408","",,,,
+"6","Kazakh","","424","408","",,,,
+"6","Kurdish","","425","408","",,,,
+"6","Kuwaiti","","426","408","",,,,
+"6","Kyrgyz","","427","408","",,,,
+"6","Lebanese","","428","408","",,,,
+"6","Omani","","429","408","",,,,
+"6","Palestinian","","430","408","",,,,
+"6","Pashtun","","431","408","",,,,
+"6","Persian","","432","408","",,,,
+"6","Saudi Arabian","","433","408","",,,,
+"6","Syrian","","434","408","",,,,
+"6","Tajik","","435","408","",,,,
+"6","Tatar","","436","408","",,,,
+"6","Turkish","","437","408","",,,,
+"6","Turkmen","","438","408","",,,,
+"6","Uyghur","","439","408","",,,,
+"6","Uzbek","","440","408","",,,,
+"6","Yemeni","","441","408","",,,,
+"6","West and Central Asian and Middle Eastern origins, n.i.e.","","442","408","",83,,,
+"6","South Asian origins","","443","406","",,,,
+"6","South Asian, n.o.s.","","444","443","",84,,,
+"6","Anglo-Indian","","445","443","",,,,
+"6","Bangladeshi","","446","443","",,,,
+"6","Bengali","","447","443","",,,,
+"6","Bhutanese","","448","443","",,,,
+"6","Goan","","449","443","",,,,
+"6","Gujarati","","450","443","",,,,
+"6","Indian (India)","","451","443","",,,,
+"6","Jatt","","452","443","",,,,
+"6","Kashmiri","","453","443","",,,,
+"6","Maharashtrian","","454","443","",,,,
+"6","Malayali","","455","443","",,,,
+"6","Nepali","","456","443","",,,,
+"6","Pakistani","","457","443","",,,,
+"6","Punjabi","","458","443","",,,,
+"6","Sindhi","","459","443","",,,,
+"6","Sinhalese","","460","443","",,,,
+"6","Sri Lankan","","461","443","",,,,
+"6","Tamil","","462","443","",,,,
+"6","Telugu","","463","443","",,,,
+"6","South Asian origins, n.i.e.","","464","443","",85,,,
+"6","East and Southeast Asian origins","","465","406","",,,,
+"6","East or Southeast Asian, n.o.s.","","466","465","",86,,,
+"6","Bruneian","","467","465","",,,,
+"6","Burmese","","468","465","",,,,
+"6","Cambodian (Khmer)","","469","465","",,,,
+"6","Chin","","470","465","",,,,
+"6","Chinese","","471","465","",,,,
+"6","Filipino","","472","465","",,,,
+"6","Hmong","","473","465","",,,,
+"6","Hong Konger","","474","465","",,,,
+"6","Igorot","","475","465","",,,,
+"6","Ilocano","","476","465","",,,,
+"6","Indonesian","","477","465","",,,,
+"6","Japanese","","478","465","",,,,
+"6","Javanese","","479","465","",,,,
+"6","Karen","","480","465","",,,,
+"6","Korean","","481","465","",,,,
+"6","Laotian","","482","465","",,,,
+"6","Malay","","483","465","",,,,
+"6","Malaysian","","484","465","",,,,
+"6","Mongolian","","485","465","",,,,
+"6","Singaporean","","486","465","",,,,
+"6","Taiwanese","","487","465","",,,,
+"6","Thai","","488","465","",,,,
+"6","Tibetan","","489","465","",,,,
+"6","Vietnamese","","490","465","",,,,
+"6","East and Southeast Asian origins, n.i.e.","","491","465","",87,,,
+"6","Asian origins, n.i.e.","","492","406","",88,,,
+"6","Oceanian origins","","493","1","",,,,
+"6","Oceanian, n.o.s.","","494","493","",89,,,
+"6","Pacific Islands origins","","495","493","",,,,
+"6","Pacific Islander, n.o.s.","","496","495","",90,,,
+"6","Fijian","","497","495","",,,,
+"6","Hawaiian","","498","495","",,,,
+"6","Indo-Fijian","","499","495","",,,,
+"6","Polynesian, n.o.s.","","500","495","",91,,,
+"6","Samoan","","501","495","",,,,
+"6","Tongan","","502","495","",,,,
+"6","Pacific Islands origins, n.i.e.","","503","495","",92,,,
+"6","Other Oceanian origins","","504","493","",,,,
+"6","Australian","","505","504","",,,,
+"6","Maori","","506","504","",,,,
+"6","New Zealander","","507","504","",,,,
+"6","Other Oceanian origins, n.i.e.","","508","504","",93,,,
+"6","Other ethnic and cultural origins","","509","1","",,,,
+"6","Amish","","510","509","",,,,
+"6","Arab, n.o.s.","","511","509","",94,,,
+"6","Black, n.o.s.","","512","509","",95,,,
+"6","Buddhist","","513","509","",,,,
+"6","Caucasian (White), n.o.s.","","514","509","",96,,,
+"6","Chaldean","","515","509","",,,,
+"6","Christian, n.i.e.","","516","509","",97,,,
+"6","Coptic","","517","509","",,,,
+"6","Creole, n.o.s.","","518","509","",98,,,
+"6","Doukhobor","","519","509","",,,,
+"6","Eurasian, n.o.s.","","520","509","",99,,,
+"6","Hindu","","521","509","",,,,
+"6","Huguenot","","522","509","",,,,
+"6","Hutterite","","523","509","",,,,
+"6","Jewish","","524","509","",,,,
+"6","Mennonite","","525","509","",,,,
+"6","Muslim","","526","509","",,,,
+"6","Sikh","","527","509","",,,,
+"6","Yazidi","","528","509","",,,,
+"6","Zoroastrian","","529","509","",,,,
+"6","Other ethnic and cultural origins, n.i.e.","","530","509","",100,,,
+"7","Total - Generation status","","1","","",102,,,
+"7","First generation","","2","1","",103,,,
+"7","Second generation","","3","1","",104,,,
+"7","Third generation or more","","4","1","",105,,,
+
+Symbol Legend
+Description,Symbol
+"not available for a specific reference period","..",
+"less than the limit of detection","<LOD",
+"value rounded to 0 (zero) where there is a meaningful distinction between true zero and the value that was rounded","0s",
+"data quality: excellent","A",
+"data quality: very good","B",
+"data quality: good","C",
+"data quality: acceptable","D",
+"use with caution","E",
+"too unreliable to be published","F",
+"not applicable","...",
+"preliminary","p",
+"revised","r",
+"suppressed to meet the confidentiality requirements of the Statistics Act","x",
+"terminated","t",
+
+"Survey Code","Survey Name"
+"3901","Census of Population"
+
+"Note ID",Note
+1,"Religion  Religion refers to the person's self-identification as having a connection or affiliation with any religious denomination, group, body, or other religiously defined community or system of belief. Religion is not limited to formal membership in a religious organization or group.  For infants or children, religion refers to the specific religious group or denomination in which they are being raised, if any.  Persons without a religious connection or affiliation can self-identify as atheist, agnostic or humanist, or can provide another applicable response."
+2,"For more information on religion variables, including information on their classifications, the questions from which they are derived, data quality and their comparability with other sources of data, please refer to the Religion Reference Guide, Census of Population, 2021."
+3,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses of "Christian," not otherwise specified (e.g., "Christian," "Christianity")."
+4,"Age    'Age' refers to the age of a person (or subject) of interest at last birthday (or relative to a specified, well-defined reference date)."
+5,"Gender  Gender refers to an individual's personal and social identity as a man, woman or non-binary person (a person who is not exclusively a man or a woman).   Gender includes the following concepts:   gender identity, which refers to the gender that a person feels internally and individually;   gender expression, which refers to the way a person presents their gender, regardless of their gender identity, through body language, aesthetic choices or accessories (e.g., clothes, hairstyle and makeup), which may have traditionally been associated with a specific gender.  A person's gender may differ from their sex at birth, and from what is indicated on their current identification or legal documents such as their birth certificate, passport or driver's licence. A person's gender may change over time.   Some people may not identify with a specific gender."
+6,"Given that the non-binary population is small, data aggregation to a two-category gender variable is sometimes necessary to protect the confidentiality of responses provided. In these cases, individuals in the category “non-binary persons” are distributed into the other two gender categories and are denoted by the “+” symbol."
+7,"This category includes men (and/or boys), as well as some non-binary persons."
+8,"This category includes women (and/or girls), as well as some non-binary persons."
+9,"Ethnic or cultural origin  Ethnic or cultural origin refers to the ethnic or cultural origins of the person's ancestors. Ancestors may have Indigenous origins, or origins that refer to different countries, or other origins that may not refer to different countries."
+10,""Ethnic or cultural origin" refers to the ethnic or cultural origins of the person's ancestors. Ancestors may have Indigenous origins, origins that refer to different countries or other origins that may not refer to different countries.   Total ethnic or cultural origin responses are the sum of single and multiple responses for each origin. Total response counts indicate the number of persons who reported a specified origin, either as their only origin or in addition to one or more other origins. The sum of all ethnic or cultural origin responses is greater than the total population estimate because of the reporting of multiple origins.   For more information on ethnic or cultural origin variables, including information on their classifications, the questions from which they are derived, data quality and their comparability with other sources of data, please refer to the Ethnic or Cultural Origin Reference Guide, Census of Population, 2021."
+11,"A single ethnic or cultural origin response occurs when a person provides one origin only."
+12,"A multiple ethnic or cultural origin response occurs when a person provides two or more origins."
+13,"Ethnic or cultural origin  Ethnic or cultural origin refers to the ethnic or cultural origins of the person's ancestors. Ancestors may have Indigenous origins, or origins that refer to different countries, or other origins that may not refer to different countries."
+14,""Ethnic or cultural origin" refers to the ethnic or cultural origins of the person's ancestors. Ancestors may have Indigenous origins, origins that refer to different countries or other origins that may not refer to different countries.   This variable shows the detailed responses to the ethnic or cultural origins question. The sum of the ethnic or cultural origins in this table is greater than the total population estimate because a person may report more than one ethnic or cultural origin in the census. In general, data for an ethnic or cultural origin are included in this variable if the estimate is approximately 500 or higher.   Because of computer system constraints, the following ethnic or cultural origin categories that include special characters cannot be presented correctly: Kwakwaka'wakw, n.o.s.; 'Namgis; Kwakwaka'wakw origins, n.i.e.; Stó:lo; and WSÁNEC (Saanich). For the correct spelling of these names, please go to www.statcan.gc.ca/en/subjects/standard/otherclass-alpha/origins2021spchar.   For more information on ethnic or cultural origin variables, including information on their classifications, the questions from which they are derived, data quality and their comparability with other sources of data, please refer to the Ethnic or Cultural Origin Reference Guide, Census of Population, 2021."
+15,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating North American origins, not otherwise specified (e.g., "North American")."
+16,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating North American Indigenous origins, not otherwise specified (e.g., "Aboriginal," "Indigenous")."
+17,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating First Nations (North American Indian) origins, not otherwise specified (e.g., "First Nations," "North American Indian")."
+18,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Anishinaabe origins, not otherwise specified (e.g., "Anishinaabe")."
+19,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Anishinaabe origins, not included elsewhere (e.g., "Mississauga," "Nipissing")."
+20,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Blackfoot origins, not otherwise specified (e.g., "Blackfoot")."
+21,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Blackfoot origins, not included elsewhere (e.g., "Blackfeet")."
+22,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Cree origins, not otherwise specified (e.g., "Cree")."
+23,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Cree origins, not included elsewhere (e.g., "Northern Quebec Cree," "James Bay Cree")."
+24,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Dene origins, not otherwise specified (e.g., "Dene")."
+25,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Dene origins, not included elsewhere (e.g., "Athabaskan," "Tagish")."
+26,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Innu origins, not otherwise specified (e.g., "Innu," "Montagnais")."
+27,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Iroquoian (Haudenosaunee) origins, not otherwise specified (e.g., "Iroquois," "Haudenosaunee")."
+28,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Iroquoian (Haudenosaunee) origins, not included elsewhere (e.g., "Onondaga," "Seneca")."
+29,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Kwakwaka'wakw origins, not otherwise specified (e.g.,"'Kwakwaka'wakw")."
+30,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Kwakwaka'wakw origins, not included elsewhere (e.g., "Gwa'sala," "Nakwaxda'xw")."
+31,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Mi'kmaq origins, not otherwise specified (e.g., "Mi'kmaq")."
+32,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Nuu-chah-nulth origins, not otherwise specified (e.g., "Nuu-chah-nulth")."
+33,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Nuu-chah-nulth origins, not included elsewhere (e.g., "Hesquiaht," "Huu-ay-aht")."
+34,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Salish origins, not otherwise specified (e.g., "Salish")."
+35,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Coast Salish origins, not otherwise specified (e.g., "Coast Salish")."
+36,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Coast Salish origins, not included elsewhere (e.g., "Halalt," "Malahat")."
+37,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Interior Salish origins, not otherwise specified (e.g., "Interior Salish")."
+38,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Interior Salish origins, not included elsewhere (e.g., "Sinixt")."
+39,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Sioux origins, not otherwise specified (e.g., "Sioux")."
+40,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific First Nations (North American Indian) origins, not included elsewhere (e.g., "Crow," "Nez Perce")."
+41,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Inuit origins, not otherwise specified (e.g., "Inuit")."
+42,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Inuit origins, not included elsewhere (e.g., "Copper Inuit," "Labrador Inuit")."
+43,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific North American origins, not included elsewhere (e.g., "Greenlandic," "Maritimer")."
+44,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating European origins, not otherwise specified (e.g., "European")."
+45,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating British Isles origins, not otherwise specified (e.g., "British," "United Kingdom")."
+46,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific British Isles origins, not included elsewhere (e.g., "Gaelic")."
+47,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating French origins, not otherwise specified (e.g., "French")."
+48,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific French origins, not included elsewhere (e.g., "Burgundian," "Picard")."
+49,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Western European origins, not otherwise specified (e.g., "Western European")."
+50,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Western European origins, not included elsewhere (e.g., "Liechtensteiner")."
+51,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Northern European origins, not otherwise specified (e.g., "Northern European," "Scandinavian")."
+52,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Northern European origins, not included elsewhere (e.g., "Faroese")."
+53,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Southern European origins, not otherwise specified (e.g., "Southern European")."
+54,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Southern European origins, not included elsewhere (e.g., "Andorran," "Gibraltarian")."
+55,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Southeast European origins, not otherwise specified (e.g., "Southeast European")."
+56,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Yugoslavian origins, not otherwise specified (e.g., "Yugoslavian")."
+57,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Southeast European origins, not included elsewhere (e.g., "Balkan," "Illyrian")."
+58,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Eastern European origins, not otherwise specified (e.g., "Eastern European")."
+59,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Czechoslovakian origins, not otherwise specified (e.g., "Czechoslovakian")."
+60,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Eastern European origins, not included elsewhere (e.g., "Baltic," "Moravian")."
+61,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Celtic origins, not otherwise specified (e.g., "Celtic")."
+62,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Slavic origins, not otherwise specified (e.g., "Slavic")."
+63,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific European origins, not included elsewhere (e.g., "Central European")."
+64,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Caribbean origins, not otherwise specified (e.g., "Caribbean")."
+65,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating West Indian origins, not otherwise specified (e.g., "West Indian")."
+66,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Caribbean origins, not included elsewhere (e.g., "Anguillan," "Caymanian")."
+67,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Latin, Central or South American origins, not otherwise specified (e.g., "Latin American," "South American")."
+68,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Hispanic origins, not otherwise specified (e.g., "Hispanic")."
+69,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Indigenous origins from Latin, Central and South America, not included elsewhere (e.g., "Aztec," "Inca")."
+70,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Latin, Central and South American origins, not included elsewhere (e.g., "French Guianese")."
+71,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating African origins, not otherwise specified (e.g., "African")."
+72,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Central or West African origins, not otherwise specified (e.g., "Central African," "West African")."
+73,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Akan origins, not otherwise specified (e.g., "Akan")."
+74,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Central and West African origins, not included elsewhere (e.g., "Saint Helenian")."
+75,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating North African origins, not otherwise specified (e.g., "North African")."
+76,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific North African origins, not included elsewhere (e.g., "Masalit," "Nuba")."
+77,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Southern or East African origins, not otherwise specified (e.g., "East African")."
+78,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Bantu origins, not otherwise specified (e.g., "Bantu")."
+79,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Southern and East African origins, not included elsewhere (e.g., "Comorian," "Swazi")."
+80,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific African origins, not included elsewhere (e.g., "Sub-Saharan African")."
+81,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Asian origins, not otherwise specified (e.g., "Asian")."
+82,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating West or Central Asian or Middle Eastern origins, not otherwise specified (e.g., "Central Asian," "Middle Eastern," "West Asian")."
+83,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific West and Central Asian and Middle Eastern origins, not included elsewhere (e.g., "Bahraini," "Turkish Cypriot")."
+84,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating South Asian origins, not otherwise specified (e.g., "South Asian")."
+85,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific South Asian origins, not included elsewhere (e.g., "Konkani," "Newar")."
+86,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating East or Southeast Asian origins, not otherwise specified (e.g., "East Asian," "Southeast Asian")."
+87,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific East and Southeast Asian origins, not included elsewhere (e.g., "Peranakan," "Rohingya")."
+88,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Asian origins, not included elsewhere (e.g., "North Asian," "Sherpa")."
+89,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Oceanian origins, not otherwise specified (e.g., "Oceanian")."
+90,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Pacific Islander origins, not otherwise specified (e.g., "Pacific Islander")."
+91,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Polynesian origins, not otherwise specified (e.g., "Polynesian")."
+92,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Pacific Islands origins, not included elsewhere (e.g., "Chamorro," "Tahitian")."
+93,"The abbreviation "n.i.e." means "not included elsewhere." This category includes specific Oceanian origins, not included elsewhere (e.g., "Austronesian," "Indigenous Australian")."
+94,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Arab origins, not otherwise specified (e.g., "Arab")."
+95,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Black origins, not otherwise specified (e.g., "Black")."
+96,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Caucasian (White) origins, not otherwise specified (e.g., "Caucasian")."
+97,"The abbreviation "n.i.e." means "not included elsewhere." This category includes responses indicating Christian origins, not included elsewhere (e.g., "Christian," "Baptist," "Catholic")."
+98,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Creole origins, not otherwise specified (e.g., "Creole")."
+99,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses indicating Eurasian origins, not otherwise specified (e.g., "Eurasian")."
+100,"The abbreviation "n.i.e." means "not included elsewhere." This category includes other ethnic and cultural origins, not otherwise specified (e.g., "Mediterranean," "Pagan")."
+101,"Generation status  Generation status refers to whether or not the person or the person's parents were born in Canada."
+102,"For more information on generation status variables, including information on their classifications, the questions from which they are derived, data quality and their comparability with other sources of data, please refer to the Place of Birth, Generation Status, Citizenship and Immigration Reference Guide, Census of Population, 2021."
+103,"'First generation' includes persons who were born outside Canada. For the most part, these are people who are now, or once were, immigrants to Canada."
+104,"'Second generation' includes persons who were born in Canada and had at least one parent born outside Canada. For the most part, these are the children of immigrants."
+105,"'Third generation or more' includes persons who were born in Canada with all parents born in Canada."
+
+"Correction ID","Correction Date","Correction Note"
+"Dimension ID","Member ID","Attribute Key",Title,Label,"Long Label",Value
+1,1,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.1"
+1,1,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","01"
+1,1,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Country"
+1,1,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","Country"
+1,1,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","..."
+1,1,10,"PR_CODE","Province or territory geocode","Province or territory geocode","01"
+1,1,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,1,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Country"
+1,1,12,"GEO_NAME","Geography name","Geography name","Canada"
+1,1,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,1,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000011124"
+1,1,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.3"
+1,2,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.1"
+1,2,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","10"
+1,2,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,2,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,2,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.L."
+1,2,10,"PR_CODE","Province or territory geocode","Province or territory geocode","10"
+1,2,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,2,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,2,12,"GEO_NAME","Geography name","Geography name","Newfoundland and Labrador"
+1,2,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,2,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000210"
+1,2,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.4"
+1,3,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.9"
+1,3,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","001"
+1,3,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,3,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,3,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.L."
+1,3,10,"PR_CODE","Province or territory geocode","Province or territory geocode","10"
+1,3,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,3,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,3,12,"GEO_NAME","Geography name","Geography name","St. John's"
+1,3,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,3,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503001"
+1,3,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.1"
+1,4,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.4"
+1,4,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","11"
+1,4,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,4,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,4,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","P.E.I."
+1,4,10,"PR_CODE","Province or territory geocode","Province or territory geocode","11"
+1,4,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,4,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,4,12,"GEO_NAME","Geography name","Geography name","Prince Edward Island"
+1,4,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,4,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000211"
+1,4,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.2"
+1,5,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.9"
+1,5,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","12"
+1,5,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,5,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,5,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.S."
+1,5,10,"PR_CODE","Province or territory geocode","Province or territory geocode","12"
+1,5,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,5,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,5,12,"GEO_NAME","Geography name","Geography name","Nova Scotia"
+1,5,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,5,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000212"
+1,5,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.9"
+1,6,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.8"
+1,6,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","205"
+1,6,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,6,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,6,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.S."
+1,6,10,"PR_CODE","Province or territory geocode","Province or territory geocode","12"
+1,6,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,6,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,6,12,"GEO_NAME","Geography name","Geography name","Halifax"
+1,6,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,6,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503205"
+1,6,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.6"
+1,7,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.2"
+1,7,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","13"
+1,7,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,7,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,7,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.B."
+1,7,10,"PR_CODE","Province or territory geocode","Province or territory geocode","13"
+1,7,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,7,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,7,12,"GEO_NAME","Geography name","Geography name","New Brunswick"
+1,7,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,7,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000213"
+1,7,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.3"
+1,8,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.3"
+1,8,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","320"
+1,8,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,8,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,8,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.B."
+1,8,10,"PR_CODE","Province or territory geocode","Province or territory geocode","13"
+1,8,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,8,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,8,12,"GEO_NAME","Geography name","Geography name","Fredericton"
+1,8,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,8,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503320"
+1,8,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.2"
+1,9,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.3"
+1,9,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","305"
+1,9,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,9,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,9,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.B."
+1,9,10,"PR_CODE","Province or territory geocode","Province or territory geocode","13"
+1,9,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,9,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,9,12,"GEO_NAME","Geography name","Geography name","Moncton"
+1,9,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,9,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503305"
+1,9,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.8"
+1,10,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","4.0"
+1,10,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","310"
+1,10,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,10,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,10,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.B."
+1,10,10,"PR_CODE","Province or territory geocode","Province or territory geocode","13"
+1,10,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,10,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,10,12,"GEO_NAME","Geography name","Geography name","Saint John"
+1,10,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,10,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503310"
+1,10,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.9"
+1,11,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.9"
+1,11,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","24"
+1,11,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,11,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,11,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Que."
+1,11,10,"PR_CODE","Province or territory geocode","Province or territory geocode","24"
+1,11,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,11,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,11,12,"GEO_NAME","Geography name","Geography name","Quebec"
+1,11,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,11,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000224"
+1,11,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.7"
+1,12,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","1.5"
+1,12,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","447"
+1,12,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,12,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,12,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Que."
+1,12,10,"PR_CODE","Province or territory geocode","Province or territory geocode","24"
+1,12,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,12,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,12,12,"GEO_NAME","Geography name","Geography name","Drummondville"
+1,12,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,12,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503447"
+1,12,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","2.5"
+1,13,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.6"
+1,13,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","462"
+1,13,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,13,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,13,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Que."
+1,13,10,"PR_CODE","Province or territory geocode","Province or territory geocode","24"
+1,13,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,13,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,13,12,"GEO_NAME","Geography name","Geography name","Montréal"
+1,13,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,13,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503462"
+1,13,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.4"
+1,14,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.5"
+1,14,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","421"
+1,14,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,14,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,14,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Que."
+1,14,10,"PR_CODE","Province or territory geocode","Province or territory geocode","24"
+1,14,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,14,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,14,12,"GEO_NAME","Geography name","Geography name","Québec"
+1,14,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,14,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503421"
+1,14,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.2"
+1,15,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.8"
+1,15,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","408"
+1,15,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,15,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,15,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Que."
+1,15,10,"PR_CODE","Province or territory geocode","Province or territory geocode","24"
+1,15,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,15,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,15,12,"GEO_NAME","Geography name","Geography name","Saguenay"
+1,15,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,15,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503408"
+1,15,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.8"
+1,16,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.6"
+1,16,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","433"
+1,16,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,16,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,16,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Que."
+1,16,10,"PR_CODE","Province or territory geocode","Province or territory geocode","24"
+1,16,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,16,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,16,12,"GEO_NAME","Geography name","Geography name","Sherbrooke"
+1,16,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,16,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503433"
+1,16,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.7"
+1,17,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.5"
+1,17,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","442"
+1,17,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,17,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,17,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Que."
+1,17,10,"PR_CODE","Province or territory geocode","Province or territory geocode","24"
+1,17,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,17,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,17,12,"GEO_NAME","Geography name","Geography name","Trois-Rivières"
+1,17,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,17,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503442"
+1,17,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.0"
+1,18,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.8"
+1,18,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","35"
+1,18,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,18,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,18,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,18,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,18,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,18,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,18,12,"GEO_NAME","Geography name","Geography name","Ontario"
+1,18,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,18,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000235"
+1,18,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.8"
+1,19,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.6"
+1,19,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","568"
+1,19,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,19,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,19,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,19,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,19,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,19,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,19,12,"GEO_NAME","Geography name","Geography name","Barrie"
+1,19,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,19,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503568"
+1,19,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.0"
+1,20,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.6"
+1,20,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","522"
+1,20,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,20,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,20,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,20,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,20,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,20,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,20,12,"GEO_NAME","Geography name","Geography name","Belleville - Quinte West"
+1,20,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,20,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503522"
+1,20,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.0"
+1,21,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.5"
+1,21,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","543"
+1,21,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,21,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,21,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,21,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,21,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,21,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,21,12,"GEO_NAME","Geography name","Geography name","Brantford"
+1,21,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,21,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503543"
+1,21,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.7"
+1,22,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.6"
+1,22,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","580"
+1,22,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,22,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,22,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,22,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,22,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,22,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,22,12,"GEO_NAME","Geography name","Geography name","Greater Sudbury"
+1,22,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,22,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503580"
+1,22,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.0"
+1,23,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.4"
+1,23,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","550"
+1,23,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,23,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,23,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,23,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,23,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,23,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,23,12,"GEO_NAME","Geography name","Geography name","Guelph"
+1,23,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,23,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503550"
+1,23,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.2"
+1,24,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.2"
+1,24,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","537"
+1,24,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,24,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,24,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,24,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,24,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,24,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,24,12,"GEO_NAME","Geography name","Geography name","Hamilton"
+1,24,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,24,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503537"
+1,24,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.0"
+1,25,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","4.0"
+1,25,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","521"
+1,25,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,25,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,25,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,25,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,25,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,25,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,25,12,"GEO_NAME","Geography name","Geography name","Kingston"
+1,25,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,25,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503521"
+1,25,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.5"
+1,26,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.3"
+1,26,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","541"
+1,26,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,26,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,26,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,26,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,26,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,26,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,26,12,"GEO_NAME","Geography name","Geography name","Kitchener - Cambridge - Waterloo"
+1,26,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,26,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503541"
+1,26,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.3"
+1,27,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.6"
+1,27,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","555"
+1,27,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,27,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,27,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,27,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,27,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,27,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,27,12,"GEO_NAME","Geography name","Geography name","London"
+1,27,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,27,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503555"
+1,27,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.3"
+1,28,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","1.9"
+1,28,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","532"
+1,28,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,28,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,28,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,28,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,28,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,28,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,28,12,"GEO_NAME","Geography name","Geography name","Oshawa"
+1,28,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,28,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503532"
+1,28,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.3"
+1,29,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.6"
+1,29,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","505"
+1,29,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,29,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,29,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont. / Que."
+1,29,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,29,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,29,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,29,12,"GEO_NAME","Geography name","Geography name","Ottawa - Gatineau"
+1,29,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,29,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503505"
+1,29,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.4"
+1,30,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.3"
+1,30,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","35505"
+1,30,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area part"
+1,30,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,30,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,30,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,30,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,30,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area part"
+1,30,12,"GEO_NAME","Geography name","Geography name","Ottawa - Gatineau (Ontario part)"
+1,30,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,30,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S050535505"
+1,30,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.0"
+1,31,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.6"
+1,31,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","24505"
+1,31,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area part"
+1,31,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,31,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Que."
+1,31,10,"PR_CODE","Province or territory geocode","Province or territory geocode","24"
+1,31,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,31,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area part"
+1,31,12,"GEO_NAME","Geography name","Geography name","Ottawa - Gatineau (Quebec part)"
+1,31,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,31,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S050524505"
+1,31,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.7"
+1,32,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.6"
+1,32,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","529"
+1,32,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,32,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,32,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,32,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,32,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,32,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,32,12,"GEO_NAME","Geography name","Geography name","Peterborough"
+1,32,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,32,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503529"
+1,32,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.0"
+1,33,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.0"
+1,33,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","539"
+1,33,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,33,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,33,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,33,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,33,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,33,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,33,12,"GEO_NAME","Geography name","Geography name","St. Catharines - Niagara"
+1,33,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,33,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503539"
+1,33,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.1"
+1,34,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.3"
+1,34,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","595"
+1,34,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,34,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,34,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,34,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,34,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,34,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,34,12,"GEO_NAME","Geography name","Geography name","Thunder Bay"
+1,34,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,34,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503595"
+1,34,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.7"
+1,35,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.7"
+1,35,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","535"
+1,35,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,35,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,35,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,35,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,35,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,35,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,35,12,"GEO_NAME","Geography name","Geography name","Toronto"
+1,35,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,35,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503535"
+1,35,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.6"
+1,36,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.4"
+1,36,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","559"
+1,36,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,36,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,36,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,36,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,36,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,36,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,36,12,"GEO_NAME","Geography name","Geography name","Windsor"
+1,36,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,36,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503559"
+1,36,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.1"
+1,37,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.5"
+1,37,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","46"
+1,37,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,37,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,37,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Man."
+1,37,10,"PR_CODE","Province or territory geocode","Province or territory geocode","46"
+1,37,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,37,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,37,12,"GEO_NAME","Geography name","Geography name","Manitoba"
+1,37,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,37,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000246"
+1,37,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.6"
+1,38,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.8"
+1,38,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","602"
+1,38,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,38,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,38,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Man."
+1,38,10,"PR_CODE","Province or territory geocode","Province or territory geocode","46"
+1,38,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,38,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,38,12,"GEO_NAME","Geography name","Geography name","Winnipeg"
+1,38,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,38,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503602"
+1,38,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.1"
+1,39,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","4.5"
+1,39,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","47"
+1,39,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,39,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,39,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Sask."
+1,39,10,"PR_CODE","Province or territory geocode","Province or territory geocode","47"
+1,39,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,39,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,39,12,"GEO_NAME","Geography name","Geography name","Saskatchewan"
+1,39,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,39,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000247"
+1,39,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","6.5"
+1,40,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.9"
+1,40,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","705"
+1,40,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,40,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,40,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Sask."
+1,40,10,"PR_CODE","Province or territory geocode","Province or territory geocode","47"
+1,40,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,40,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,40,12,"GEO_NAME","Geography name","Geography name","Regina"
+1,40,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,40,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503705"
+1,40,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.6"
+1,41,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.5"
+1,41,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","725"
+1,41,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,41,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,41,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Sask."
+1,41,10,"PR_CODE","Province or territory geocode","Province or territory geocode","47"
+1,41,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,41,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,41,12,"GEO_NAME","Geography name","Geography name","Saskatoon"
+1,41,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,41,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503725"
+1,41,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.1"
+1,42,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.6"
+1,42,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","48"
+1,42,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,42,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,42,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Alta."
+1,42,10,"PR_CODE","Province or territory geocode","Province or territory geocode","48"
+1,42,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,42,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,42,12,"GEO_NAME","Geography name","Geography name","Alberta"
+1,42,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,42,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000248"
+1,42,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.6"
+1,43,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.5"
+1,43,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","825"
+1,43,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,43,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,43,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Alta."
+1,43,10,"PR_CODE","Province or territory geocode","Province or territory geocode","48"
+1,43,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,43,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,43,12,"GEO_NAME","Geography name","Geography name","Calgary"
+1,43,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,43,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503825"
+1,43,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.7"
+1,44,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.2"
+1,44,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","835"
+1,44,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,44,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,44,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Alta."
+1,44,10,"PR_CODE","Province or territory geocode","Province or territory geocode","48"
+1,44,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,44,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,44,12,"GEO_NAME","Geography name","Geography name","Edmonton"
+1,44,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,44,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503835"
+1,44,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.3"
+1,45,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.4"
+1,45,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","810"
+1,45,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,45,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,45,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Alta."
+1,45,10,"PR_CODE","Province or territory geocode","Province or territory geocode","48"
+1,45,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,45,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,45,12,"GEO_NAME","Geography name","Geography name","Lethbridge"
+1,45,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,45,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503810"
+1,45,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.1"
+1,46,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.0"
+1,46,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","830"
+1,46,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,46,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,46,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Alta."
+1,46,10,"PR_CODE","Province or territory geocode","Province or territory geocode","48"
+1,46,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,46,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,46,12,"GEO_NAME","Geography name","Geography name","Red Deer"
+1,46,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,46,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503830"
+1,46,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.3"
+1,47,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.5"
+1,47,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","59"
+1,47,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,47,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,47,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","B.C."
+1,47,10,"PR_CODE","Province or territory geocode","Province or territory geocode","59"
+1,47,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,47,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,47,12,"GEO_NAME","Geography name","Geography name","British Columbia"
+1,47,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,47,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000259"
+1,47,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.9"
+1,48,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.7"
+1,48,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","932"
+1,48,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,48,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,48,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","B.C."
+1,48,10,"PR_CODE","Province or territory geocode","Province or territory geocode","59"
+1,48,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,48,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,48,12,"GEO_NAME","Geography name","Geography name","Abbotsford - Mission"
+1,48,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,48,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503932"
+1,48,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.7"
+1,49,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.4"
+1,49,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","930"
+1,49,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,49,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,49,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","B.C."
+1,49,10,"PR_CODE","Province or territory geocode","Province or territory geocode","59"
+1,49,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,49,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,49,12,"GEO_NAME","Geography name","Geography name","Chilliwack"
+1,49,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,49,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503930"
+1,49,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.7"
+1,50,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.9"
+1,50,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","925"
+1,50,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,50,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,50,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","B.C."
+1,50,10,"PR_CODE","Province or territory geocode","Province or territory geocode","59"
+1,50,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,50,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,50,12,"GEO_NAME","Geography name","Geography name","Kamloops"
+1,50,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,50,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503925"
+1,50,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.9"
+1,51,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","4.2"
+1,51,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","915"
+1,51,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,51,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,51,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","B.C."
+1,51,10,"PR_CODE","Province or territory geocode","Province or territory geocode","59"
+1,51,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,51,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,51,12,"GEO_NAME","Geography name","Geography name","Kelowna"
+1,51,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,51,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503915"
+1,51,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.8"
+1,52,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.7"
+1,52,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","938"
+1,52,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,52,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,52,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","B.C."
+1,52,10,"PR_CODE","Province or territory geocode","Province or territory geocode","59"
+1,52,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,52,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,52,12,"GEO_NAME","Geography name","Geography name","Nanaimo"
+1,52,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,52,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503938"
+1,52,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.9"
+1,53,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.0"
+1,53,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","933"
+1,53,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,53,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,53,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","B.C."
+1,53,10,"PR_CODE","Province or territory geocode","Province or territory geocode","59"
+1,53,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,53,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,53,12,"GEO_NAME","Geography name","Geography name","Vancouver"
+1,53,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,53,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503933"
+1,53,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.9"
+1,54,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.9"
+1,54,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","935"
+1,54,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Census metropolitan area"
+1,54,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","CMA"
+1,54,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","B.C."
+1,54,10,"PR_CODE","Province or territory geocode","Province or territory geocode","59"
+1,54,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,54,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Census metropolitan area"
+1,54,12,"GEO_NAME","Geography name","Geography name","Victoria"
+1,54,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,54,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021S0503935"
+1,54,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.2"
+1,55,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","4.3"
+1,55,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","60"
+1,55,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,55,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","TERR"
+1,55,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Y.T."
+1,55,10,"PR_CODE","Province or territory geocode","Province or territory geocode","60"
+1,55,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,55,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Territory"
+1,55,12,"GEO_NAME","Geography name","Geography name","Yukon"
+1,55,13,"DQF_CODE","Data quality flag","Data quality flag","00010"
+1,55,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000260"
+1,55,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","10.5"
+1,56,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","8.2"
+1,56,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","61"
+1,56,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,56,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","TERR"
+1,56,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.W.T."
+1,56,10,"PR_CODE","Province or territory geocode","Province or territory geocode","61"
+1,56,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,56,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Territory"
+1,56,12,"GEO_NAME","Geography name","Geography name","Northwest Territories"
+1,56,13,"DQF_CODE","Data quality flag","Data quality flag","00010"
+1,56,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000261"
+1,56,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","10.8"
+1,57,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","20.2"
+1,57,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","62"
+1,57,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,57,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","TERR"
+1,57,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Nvt."
+1,57,10,"PR_CODE","Province or territory geocode","Province or territory geocode","62"
+1,57,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,57,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Territory"
+1,57,12,"GEO_NAME","Geography name","Geography name","Nunavut"
+1,57,13,"DQF_CODE","Data quality flag","Data quality flag","02020"
+1,57,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000262"
+1,57,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","21.9"
+
+
+
+
+
+
+

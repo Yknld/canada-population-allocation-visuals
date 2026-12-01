@@ -1,0 +1,289 @@
+﻿"Cube Title","Product Id","CANSIM Id",URL,"Cube Notes","Archive Status",Frequency,"Start Reference Period","End Reference Period","Total number of dimensions",Universe,"Variable List"
+"Religion by Indigenous identity: Canada, provinces and territories","98100288",,"https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810028801",,"CURRENT - a cube available to the public and that is current","Occasional","2021-01-01","2021-01-01","6","Population in private households, 2021 Census — 25% Sample data","Religion (25), Indigenous identity (9), Age (10), Gender (3), Statistics (3)"
+
+"Dimension ID","Dimension name","Dimension Notes","Dimension Correction Notes","Dimension Definitions"
+"1","Geography",,,""
+"2","Age (10)",1,,""
+"3","Gender (3)",2;3,,""
+"4","Statistics (3)",,,""
+"5","Religion (25)",6,,""
+"6","Indigenous identity (9)",9,,""
+
+"Dimension ID","Member Name","Classification Code","Member ID","Parent Member ID",Terminated,"Member Notes","Member Correction Notes","Member Geo Attribute Keys","Member Definitions"
+"1","Canada","[11124]","1","","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Newfoundland and Labrador","[10]","2","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Prince Edward Island","[11]","3","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Nova Scotia","[12]","4","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","New Brunswick","[13]","5","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Quebec","[24]","6","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Ontario","[35]","7","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Manitoba","[46]","8","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Saskatchewan","[47]","9","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Alberta","[48]","10","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","British Columbia","[59]","11","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Yukon","[60]","12","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Northwest Territories","[61]","13","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"1","Nunavut","[62]","14","1","",,,17;3;4;5;9;10;14;15;12;13;16;18,
+"2","Total - Age","","1","","",,,,
+"2","0 to 14 years","","2","1","",,,,
+"2","15 years and over","","3","1","",,,,
+"2","15 to 24 years","","4","3","",,,,
+"2","25 to 54 years","","5","3","",,,,
+"2","25 to 34 years","","6","5","",,,,
+"2","35 to 44 years","","7","5","",,,,
+"2","45 to 54 years","","8","5","",,,,
+"2","55 to 64 years","","9","3","",,,,
+"2","65 years and over","","10","3","",,,,
+"3","Total - Gender","","1","","",,,,
+"3","Men+","","2","1","",4,,,
+"3","Women+","","3","1","",5,,,
+"4","Count","","1","","",,,,
+"4","95% confidence interval lower bound, Count","","2","","",,,,
+"4","95% confidence interval upper bound, Count","","3","","",,,,
+"5","Total - Religion","","1","","",7,,,
+"5","Buddhist","","2","1","",,,,
+"5","Christian","","3","1","",,,,
+"5","Christian, n.o.s.","","4","3","",8,,,
+"5","Anabaptist","","5","3","",,,,
+"5","Anglican","","6","3","",,,,
+"5","Baptist","","7","3","",,,,
+"5","Catholic","","8","3","",,,,
+"5","Christian Orthodox","","9","3","",,,,
+"5","Jehovah's Witness","","10","3","",,,,
+"5","Latter Day Saints","","11","3","",,,,
+"5","Lutheran","","12","3","",,,,
+"5","Methodist and Wesleyan (Holiness)","","13","3","",,,,
+"5","Pentecostal and other Charismatic","","14","3","",,,,
+"5","Presbyterian","","15","3","",,,,
+"5","Reformed","","16","3","",,,,
+"5","United Church","","17","3","",,,,
+"5","Other Christian and Christian-related traditions","","18","3","",,,,
+"5","Hindu","","19","1","",,,,
+"5","Jewish","","20","1","",,,,
+"5","Muslim","","21","1","",,,,
+"5","Sikh","","22","1","",,,,
+"5","Traditional (North American Indigenous) spirituality","","23","1","",,,,
+"5","Other religions and spiritual traditions","","24","1","",,,,
+"5","No religion and secular perspectives","","25","1","",,,,
+"6","Total - Indigenous identity","","1","","",10,,,
+"6","Indigenous identity","","2","1","",11,,,
+"6","Single Indigenous responses","","3","2","",12,,,
+"6","First Nations (North American Indian)","","4","3","",,,,
+"6","Métis","","5","3","",,,,
+"6","Inuk (Inuit)","","6","3","",,,,
+"6","Multiple Indigenous responses","","7","2","",13,,,
+"6","Indigenous responses not included elsewhere","","8","2","",14,,,
+"6","Non-Indigenous identity","","9","1","",,,,
+
+Symbol Legend
+Description,Symbol
+"not available for a specific reference period","..",
+"less than the limit of detection","<LOD",
+"value rounded to 0 (zero) where there is a meaningful distinction between true zero and the value that was rounded","0s",
+"data quality: excellent","A",
+"data quality: very good","B",
+"data quality: good","C",
+"data quality: acceptable","D",
+"use with caution","E",
+"too unreliable to be published","F",
+"not applicable","...",
+"preliminary","p",
+"revised","r",
+"suppressed to meet the confidentiality requirements of the Statistics Act","x",
+"terminated","t",
+
+"Survey Code","Survey Name"
+"3901","Census of Population"
+
+"Note ID",Note
+1,"Age    'Age' refers to the age of a person (or subject) of interest at last birthday (or relative to a specified, well-defined reference date)."
+2,"Gender  Gender refers to an individual's personal and social identity as a man, woman or non-binary person (a person who is not exclusively a man or a woman).   Gender includes the following concepts:   gender identity, which refers to the gender that a person feels internally and individually;   gender expression, which refers to the way a person presents their gender, regardless of their gender identity, through body language, aesthetic choices or accessories (e.g., clothes, hairstyle and makeup), which may have traditionally been associated with a specific gender.  A person's gender may differ from their sex at birth, and from what is indicated on their current identification or legal documents such as their birth certificate, passport or driver's licence. A person's gender may change over time.   Some people may not identify with a specific gender."
+3,"Given that the non-binary population is small, data aggregation to a two-category gender variable is sometimes necessary to protect the confidentiality of responses provided. In these cases, individuals in the category “non-binary persons” are distributed into the other two gender categories and are denoted by the “+” symbol."
+4,"This category includes men (and/or boys), as well as some non-binary persons."
+5,"This category includes women (and/or girls), as well as some non-binary persons."
+6,"Religion  Religion refers to the person's self-identification as having a connection or affiliation with any religious denomination, group, body, or other religiously defined community or system of belief. Religion is not limited to formal membership in a religious organization or group.  For infants or children, religion refers to the specific religious group or denomination in which they are being raised, if any.  Persons without a religious connection or affiliation can self-identify as atheist, agnostic or humanist, or can provide another applicable response."
+7,"For more information on religion variables, including information on their classifications, the questions from which they are derived, data quality and their comparability with other sources of data, please refer to the Religion Reference Guide, Census of Population, 2021."
+8,"The abbreviation "n.o.s." means "not otherwise specified." This category includes responses of "Christian," not otherwise specified (e.g., "Christian," "Christianity")."
+9,"Indigenous identity  Indigenous identity refers to whether the person identified with the Indigenous peoples of Canada. This includes those who identify as First Nations (North American Indian), Métis and/or Inuk (Inuit), and/or those who report being Registered or Treaty Indians (that is, registered under the Indian Act of Canada), and/or those who have membership in a First Nation or Indian band. Aboriginal peoples of Canada (referred to here as Indigenous peoples) are defined in the Constitution Act, 1982, Section 35 (2) as including the Indian, Inuit and Métis peoples of Canada."
+10,"Users should be aware that the estimates associated with this variable are more affected than most by the incomplete enumeration of certain reserves and settlements in the Census of Population.   For more information on Indigenous variables, including information on their classifications, the questions from which they are derived, data quality and their comparability with other sources of data, please refer to the Indigenous Peoples Reference Guide, Census of Population, 2021 and the Indigenous Peoples Technical Report, Census of Population, 2021."
+11,"This category includes persons who identify as First Nations (North American Indian), Métis and/or Inuk (Inuit) and/or those who report being Registered or Treaty Indians (that is, registered under the Indian Act of Canada), and/or those who report having membership in a First Nation or Indian band."
+12,"This category includes persons who identify as only one Indigenous group, that is First Nations (North American Indian), Métis or Inuk (Inuit)."
+13,"This category includes persons who identify as any two or all three of the following: First Nations (North American Indian), Métis and/or Inuk (Inuit)."
+14,"This category includes persons who do not identify as First Nations (North American Indian), Métis or Inuk (Inuit) but who report having Registered or Treaty Indian status and/or Membership in a First Nation or Indian band."
+
+"Correction ID","Correction Date","Correction Note"
+"Dimension ID","Member ID","Attribute Key",Title,Label,"Long Label",Value
+1,1,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.1"
+1,1,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","01"
+1,1,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Country"
+1,1,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","Country"
+1,1,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","..."
+1,1,10,"PR_CODE","Province or territory geocode","Province or territory geocode","01"
+1,1,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,1,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Country"
+1,1,12,"GEO_NAME","Geography name","Geography name","Canada"
+1,1,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,1,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000011124"
+1,1,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.3"
+1,2,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.1"
+1,2,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","10"
+1,2,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,2,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,2,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.L."
+1,2,10,"PR_CODE","Province or territory geocode","Province or territory geocode","10"
+1,2,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,2,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,2,12,"GEO_NAME","Geography name","Geography name","Newfoundland and Labrador"
+1,2,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,2,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000210"
+1,2,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.4"
+1,3,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.4"
+1,3,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","11"
+1,3,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,3,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,3,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","P.E.I."
+1,3,10,"PR_CODE","Province or territory geocode","Province or territory geocode","11"
+1,3,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,3,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,3,12,"GEO_NAME","Geography name","Geography name","Prince Edward Island"
+1,3,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,3,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000211"
+1,3,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.2"
+1,4,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.9"
+1,4,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","12"
+1,4,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,4,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,4,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.S."
+1,4,10,"PR_CODE","Province or territory geocode","Province or territory geocode","12"
+1,4,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,4,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,4,12,"GEO_NAME","Geography name","Geography name","Nova Scotia"
+1,4,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,4,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000212"
+1,4,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.9"
+1,5,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.2"
+1,5,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","13"
+1,5,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,5,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,5,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.B."
+1,5,10,"PR_CODE","Province or territory geocode","Province or territory geocode","13"
+1,5,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,5,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,5,12,"GEO_NAME","Geography name","Geography name","New Brunswick"
+1,5,13,"DQF_CODE","Data quality flag","Data quality flag","00000"
+1,5,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000213"
+1,5,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.3"
+1,6,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.9"
+1,6,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","24"
+1,6,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,6,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,6,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Que."
+1,6,10,"PR_CODE","Province or territory geocode","Province or territory geocode","24"
+1,6,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,6,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,6,12,"GEO_NAME","Geography name","Geography name","Quebec"
+1,6,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,6,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000224"
+1,6,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.7"
+1,7,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","2.8"
+1,7,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","35"
+1,7,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,7,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,7,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Ont."
+1,7,10,"PR_CODE","Province or territory geocode","Province or territory geocode","35"
+1,7,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,7,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,7,12,"GEO_NAME","Geography name","Geography name","Ontario"
+1,7,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,7,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000235"
+1,7,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","3.8"
+1,8,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.5"
+1,8,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","46"
+1,8,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,8,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,8,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Man."
+1,8,10,"PR_CODE","Province or territory geocode","Province or territory geocode","46"
+1,8,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,8,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,8,12,"GEO_NAME","Geography name","Geography name","Manitoba"
+1,8,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,8,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000246"
+1,8,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.6"
+1,9,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","4.5"
+1,9,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","47"
+1,9,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,9,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,9,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Sask."
+1,9,10,"PR_CODE","Province or territory geocode","Province or territory geocode","47"
+1,9,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,9,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,9,12,"GEO_NAME","Geography name","Geography name","Saskatchewan"
+1,9,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,9,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000247"
+1,9,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","6.5"
+1,10,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.6"
+1,10,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","48"
+1,10,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,10,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,10,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Alta."
+1,10,10,"PR_CODE","Province or territory geocode","Province or territory geocode","48"
+1,10,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,10,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,10,12,"GEO_NAME","Geography name","Geography name","Alberta"
+1,10,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,10,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000248"
+1,10,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","5.6"
+1,11,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","3.5"
+1,11,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","59"
+1,11,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,11,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","PR"
+1,11,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","B.C."
+1,11,10,"PR_CODE","Province or territory geocode","Province or territory geocode","59"
+1,11,14,"DQF_NOTE","Data quality note","Data quality note","Excludes census data for one or more incompletely enumerated reserves or settlements."
+1,11,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Province"
+1,11,12,"GEO_NAME","Geography name","Geography name","British Columbia"
+1,11,13,"DQF_CODE","Data quality flag","Data quality flag","20000"
+1,11,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000259"
+1,11,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","4.9"
+1,12,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","4.3"
+1,12,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","60"
+1,12,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,12,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","TERR"
+1,12,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Y.T."
+1,12,10,"PR_CODE","Province or territory geocode","Province or territory geocode","60"
+1,12,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,12,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Territory"
+1,12,12,"GEO_NAME","Geography name","Geography name","Yukon"
+1,12,13,"DQF_CODE","Data quality flag","Data quality flag","00010"
+1,12,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000260"
+1,12,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","10.5"
+1,13,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","8.2"
+1,13,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","61"
+1,13,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,13,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","TERR"
+1,13,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","N.W.T."
+1,13,10,"PR_CODE","Province or territory geocode","Province or territory geocode","61"
+1,13,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,13,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Territory"
+1,13,12,"GEO_NAME","Geography name","Geography name","Northwest Territories"
+1,13,13,"DQF_CODE","Data quality flag","Data quality flag","00010"
+1,13,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000261"
+1,13,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","10.8"
+1,14,17,"TNR_SHORT_FORM","Short-form total non-response rate","Short-form total non-response rate","20.2"
+1,14,3,"ALT_GEO_CODE","Alternative geographic code","Alternative geographic code","62"
+1,14,4,"GEO_LEVEL_DESC","Geographic level","Geographic level","Province or territory"
+1,14,5,"GEO_TYPE_ABBR","Geographic area type abbreviation","Geographic area type abbreviation","TERR"
+1,14,9,"PROV_ABBR","Province or territory abbreviation","Province or territory abbreviation","Nvt."
+1,14,10,"PR_CODE","Province or territory geocode","Province or territory geocode","62"
+1,14,14,"DQF_NOTE","Data quality note","Data quality note","..."
+1,14,15,"GEO_TYPE_DESC","Geographic area type","Geographic area type","Territory"
+1,14,12,"GEO_NAME","Geography name","Geography name","Nunavut"
+1,14,13,"DQF_CODE","Data quality flag","Data quality flag","02020"
+1,14,16,"DGUID","Dissemination Geography Unique Identifier (DGUID)","Dissemination Geography Unique Identifier (DGUID)","2021A000262"
+1,14,18,"TNR_LONG_FORM","Long-form total non-response rate","Long-form total non-response rate","21.9"
+
+
+
+
+
+
