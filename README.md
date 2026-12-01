@@ -42,3 +42,7 @@ python3 population-visuals/scripts/build.py
 The first command rebuilds weights from the retained source extracts and checks the hierarchy. The second builds four offline HTML files and a local ZIP. Bulk-source extraction is optional; `extract.py` expects the corresponding Statistics Canada ZIP downloads in the sources folder. See the source manifest for table references.
 
 Source data: Statistics Canada, 2021 Census of Population. Consult the original sources and Statistics Canada terms for reuse of their data.
+
+## Inventory scope analysis
+
+[First analysis: CSVs, PNG charts and methodology](scope-analysis/README.md). Compares local and national inventories separately, retaining unresolved allocation shares.

@@ -1,0 +1,48 @@
+FIRST SCOPE ANALYSIS — exploratory planning comparison
+
+278 of 289 provisional organizations included: 235 local/regional/provincial/territorial and 43 clearly national. 11 missing/conflicting/mixed-scope entries excluded.
+
+SCOPE RULES
+Local/regional entries are assigned only to their listed province/territory as requested, even where an Atlantic or regional footprint could cross provincial boundaries. Only scopes explicitly national are assigned to Canada. National entries do not also count provincially. Mixed national/provincial descriptions are held out.
+
+FRACTIONAL ALLOCATION
+Every included organization contributes one credit. Split equally among its evidenced top-level branches, then equally among evidenced children at each level of the agreed hierarchy. This is hierarchical, not equal weight per final tag.
+The combined racialized-or-religious label receives an unresolved top-level bucket. Other broad labels reserve an unresolved bucket within their applicable branch. That bucket takes an equal share alongside the supported branches/children at that split. These uncertainty fractions are analytical conventions, not measured audience proportions. A broad parent with no supported child stays wholly unresolved within that parent.
+Migrant tags stay unresolved within the immigration/temporary-resident scope; they are not assigned automatically to non-permanent residents. Middle Eastern is kept unresolved under other racialized communities, not equated with Arab.
+
+READING THE COMPARISON
+Observed share = allocated credit / all included organizations in that location, including their unresolved credit. Target weight = the earlier 2021-derived normalized planning weight. Difference is observed minus target, in percentage points.
+Possible upper share adds all unresolved credit from compatible ancestor buckets to the selected group. This is a separate best-case bound for each group, not a simultaneous allocation or statistical confidence interval. Status statements are conditional on the fixed tags, chosen splitting convention, retained scope assignments and excluded entries. They do not account for incorrect/missing tags elsewhere or demographic definition differences.
+Newcomer/refugee service tags do not establish the census arrival/admission cohorts. Jewish tags are community based while the target is religious affiliation. These are provisional comparisons, not exact demographic matches.
+
+FIRST FINDINGS
+National: larger allocated shares than targets for Indigenous, Black and Jewish groups; smaller allocated shares for Asian, newcomer and refugee groups. National unallocated share is 23.8%, so many apparent shortfalls are not conclusive.
+National newcomer share is 1.0% versus 18.7% target under this convention; the compatible unresolved-credit bound remains below target. The census-cohort mismatch still prevents calling this a proven service gap.
+Nunavut has no locally scoped entries. NWT has one, entirely Indigenous-tagged. Treat both as recruitment/review priorities, not stable distributions.
+Nova Scotia: Indigenous, Asian and newcomer shares remain below target under the compatible-credit bound. Newfoundland and Labrador shows a similar Indigenous signal but has only three entries. Yukon has four entries and an Asian-group signal.
+In New Brunswick, Alberta, BC and Saskatchewan, roughly half of the credit remains unallocated. Better classification is more informative than precise recruitment quotas at this stage.
+
+LOCATION COUNTS AND UNALLOCATED SHARES
+Newfoundland and Labrador: 3 organizations; 18.1% unallocated
+Prince Edward Island: 3 organizations; 33.3% unallocated
+Nova Scotia: 17 organizations; 14.7% unallocated
+New Brunswick: 10 organizations; 55.0% unallocated
+Quebec: 23 organizations; 40.0% unallocated
+Ontario: 74 organizations; 37.2% unallocated
+Manitoba: 20 organizations; 41.7% unallocated
+Saskatchewan: 11 organizations; 48.5% unallocated
+Alberta: 27 organizations; 50.0% unallocated
+British Columbia: 42 organizations; 48.6% unallocated
+Yukon: 4 organizations; 25.0% unallocated
+Northwest Territories: 1 organizations; 0.0% unallocated
+Nunavut: 0 organizations; not defined (no entries) unallocated
+Canada: 43 organizations; 23.8% unallocated
+
+FILES
+group-comparisons.csv: all 238 final-group comparisons, including Canada and every province/territory.
+organization-allocation-ledger.csv: each included organization and all its fractional credits.
+scope-summary.csv: denominators and unallocated equivalents.
+excluded-scope-review.csv: 11 entries held out, with reasons.
+Two PNG charts show national comparisons and allocation completeness.
+
+No Kimi calls or new web research. Underlying inventory claims remain unverified. No recruitment counts or funding decisions are recommended. This analysis is published in the scope-analysis folder of the project repository.
