@@ -2,7 +2,15 @@
 
 Standalone visualizations of proposed population-based inventory allocation weights for all 10 Canadian provinces and 3 territories, using Statistics Canada 2021 Census data.
 
-## View the charts
+## PNG images
+
+View [all 15 PNG charts](population-visuals/images) directly on GitHub: two Canada-wide comparisons and 13 location breakdowns.
+
+![Broad scope comparison](population-visuals/images/01-broad-scope-comparison.png)
+
+To regenerate images: `python3 population-visuals/scripts/export_images.py` (requires matplotlib and numpy).
+
+## Interactive versions (optional)
 
 Download this repository and open [population-visuals/dashboard.html](population-visuals/dashboard.html) in a browser. All chart data and code are embedded; no server, installation, API key, or internet connection is needed. Source links require internet access.
 
