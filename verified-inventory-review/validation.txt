@@ -1,0 +1,6 @@
+PASS: all 68 flagged IDs have closed decisions; 65 retained, 1 alias merged, 2 removed.
+PASS: five additional scope decisions closed.
+PASS: 289 originals = 284 single-scope + 2 multi-province retained + 2 removed + 1 alias.
+PASS: each included organization totals exactly one fractional credit.
+PASS: 238 comparisons = 14 locations x 17 leaf groups.
+PASS: original inputs preserved; each retained record identifies web-review versus carried-forward status.

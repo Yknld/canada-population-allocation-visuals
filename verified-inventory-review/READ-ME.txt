@@ -1,0 +1,28 @@
+VERIFICATION AND REVISED ANALYSIS — 2 December 2026
+
+All 68 flagged records closed: 65 retained with supported tags, 1 merged alias, 2 removed for insufficient evidence. Five prior scope cases also resolved. This is NOT a fresh web audit of every original organization. The remaining 216 original records retain their prior evidence and are marked carried forward.
+
+ACTIVE INVENTORY
+286 retained organizations: 284 in the single-scope comparison, plus ARAISA and Syrian Canadian Foundation in a separate verified multi-province register. No province-level service distribution was invented. 50 national and 234 provincial/territorial organizations are compared.
+
+REMOVALS
+ID 72 Antiracist Racines: identity could not be corroborated. ID 99 CAERS: historical existence supported but current operation not established. These are evidence exclusions, not findings that the organizations never existed or legally dissolved. ID 227 is merged into ActionDignity (189).
+
+METHOD
+Each organization contributes one credit, split equally through the previously agreed population hierarchy. National organizations count against Canada only. Local/provincial organizations count against their assigned province. Verified multi-province organizations are retained outside these single-scope denominators. Headquarters and direct-service conventions are not estimates of beneficiary residence. Online availability alone is not national scope.
+The 73 overrides replace stale original tags; original columns remain visible for provenance. Specific tags need explicit program/mission/advocacy evidence. Staff networks, translated resources, founders, names, partnerships and ethnic origin alone are insufficient to establish a beneficiary tag. Broad verified missions remain broad; unresolved allocation is not unresolved organizational verification.
+For reviewed records, an explicitly broad parent target retains an unallocated share within that parent even if child targets are also documented. An equal split is a planning convention, not an observed service distribution. Parent and child are never counted as separate full organizations. Unreviewed records keep the prior mapping rules.
+Newcomers, refugees and permit holders are service proxies, not verified membership in exact 2021 census cohorts. The population hierarchy contains overlapping identities and selected subgroups. Normalized weights are planning targets, not a literal demographic partition or mandated funding formula.
+A possible upper share adds every compatible unallocated credit to one group at a time. This is an individual bound, not a simultaneously achievable allocation. Below-target status remains conditional on the taxonomy, tags, equal-credit assumptions and the 216 carried-forward records. An above-target share does not establish excess services or justify removing an organization.
+
+FINDINGS
+National unallocated credit: 22.7%.
+Asian communities: allocated 8.0%; target 27.1%; compatible-credit upper bound 24.3%.
+Newcomers (recent-immigrant proxy): allocated 0.8%; target 18.7%; compatible-credit upper bound 13.5%.
+Refugees (admitted 1980-2021): allocated 0.2%; target 14.6%; compatible-credit upper bound 12.8%.
+Nunavut has no locally scoped original entries; Northwest Territories has one. Sparse-scope results can change markedly with a single addition. Candidate research is recorded separately and has not been silently inserted into the baseline.
+
+FILES
+verification-decisions.csv: all 73 decisions and URLs. active-inventory.csv: retained records and verification status. priority-gaps.csv: model-conditional gaps. gap-candidates.csv: researched additions with scope, evidence and duplicate checks. PNGs: standalone national comparison, scope completeness and provincial gap overview.
+
+No paid external AI API calls were made. Online source checks occurred on 2 December 2026. Baseline population sources and 2021 weights are preserved alongside the exported analysis.
